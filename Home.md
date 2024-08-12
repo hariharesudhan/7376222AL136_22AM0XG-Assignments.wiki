@@ -34,8 +34,10 @@ docker version
 ![docker rm container_id](https://github.com/user-attachments/assets/facac324-4327-4455-bf72-cb62dd1d1382)
 18. docker rmi image_name
 ![docker rmi imagename](https://github.com/user-attachments/assets/872290c4-19a4-4347-b35d-ed0a2d2a10dd)
-19. nginx server on local browser
+19. docker search nginx
+![docker search image_name](https://github.com/user-attachments/assets/91a3c9df-364c-4674-86be-cb854438cd98)
+20. nginx server on local browser
 ![nginx server container running output](https://github.com/user-attachments/assets/086768b3-8cd1-40ec-85ef-b608e4128c21)
-20. Flask App on Browser
+21. Flask App on Browser
 ![basic flask app](https://github.com/user-attachments/assets/b6e697df-9cb9-4dd4-907b-a684b6e6adfe)
 
