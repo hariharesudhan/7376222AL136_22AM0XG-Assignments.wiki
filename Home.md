@@ -40,4 +40,16 @@ docker version
 ![nginx server container running output](https://github.com/user-attachments/assets/086768b3-8cd1-40ec-85ef-b608e4128c21)
 21. Flask App on Browser
 ![basic flask app](https://github.com/user-attachments/assets/b6e697df-9cb9-4dd4-907b-a684b6e6adfe)
+22. docker inspect image_name
+![docker inspect](https://github.com/user-attachments/assets/e500e1ea-1fcd-49b2-aa3f-01e95c157f17)
+23. docker save
+![docker save](https://github.com/user-attachments/assets/22f1ecba-c09f-409b-a85d-b553bf9b8dfd)
+24. docker load
+![docker load](https://github.com/user-attachments/assets/ea2ad2be-0dbe-4a58-8dbb-d12c993bd88c)
+25. docker exec -it container_id /bin/bash
+![docker exec](https://github.com/user-attachments/assets/bb7a9082-22f3-4a37-a2ee-bef53ff6c67b)
+26. docker rename old_container new_container
+![docker rename](https://github.com/user-attachments/assets/227fa97a-3142-44bb-b9f3-a9bab2dae6a5)
+27. docker history image_name
+![docker history](https://github.com/user-attachments/assets/bb2b9f02-b1b6-4c70-b606-621b633f3e52)
 
